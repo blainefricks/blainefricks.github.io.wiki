@@ -1,6 +1,7 @@
 Welcome to the blainefricks.github.io wiki!
 
 #Branches
+Taken from <a href="http://nvie.com/posts/a-successful-git-branching-model/">A successful Git branching model</a>.
 ###Core Branches
 **master** - in production <br>
 **dev** - source code <br>
